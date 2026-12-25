@@ -1,0 +1,27 @@
+<!doctype html><html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wadai • Daftar pemotretan</title>
+<style>
+body{margin:auto;max-width:680px;background:#f6f4ed;color:#163b34;font:16px/1.45 system-ui;padding:14px}h1{font-size:26px;margin:8px 0}h2{font-size:18px}header{position:sticky;top:0;background:#163b34;color:white;padding:14px;border-radius:14px}section{background:white;padding:12px;margin:12px 0;border-radius:14px}label{display:block;padding:10px 2px;border-top:1px solid #eee;cursor:pointer}label:has(:checked){color:#277459;background:#e3f7eb}input{accent-color:#187653;width:20px;height:20px;vertical-align:middle;margin-right:10px}small{display:block}progress{width:100%;accent-color:#58c897}button{font:inherit;padding:10px;border-radius:10px;border:0;background:#163b34;color:white}
+</style>
+<h1>Wadai Vision Lab</h1>
+<header><b id="count"></b><progress max="60" value="0"></progress><small id="msg"></small></header>
+<p>Backup foto asli. Satu kue yang sama per seri. P = piring, K = kemasan transparan. ★ Siapkan kertas NIM, kasus 20, tanggal. Cek minimal 3 foto terbaca.</p>
+<main></main>
+<button onclick="if(confirm('Hapus semua centang?')){items.forEach(i=>i.checked=false);update()}">Reset checklist</button>
+<script>
+const root=document.querySelector('main'), items=[],key='wadai1';
+let saved=[];
+try{saved=JSON.parse(localStorage.getItem(key)||'[]')}catch{}
+function section(title,rows,type){
+const s=document.createElement('section');s.innerHTML='<h2>'+title+'</h2>';root.append(s);
+rows.forEach(t=>{const l=document.createElement('label'),i=document.createElement('input');i.type='checkbox';i.checked=saved.includes(t);i.value=t;i.dataset.group=type;i.onchange=update;items.push(i);l.append(i,t);s.append(l)})}
+section('Kontrol awal',['N01 Lantai kosong','N02 Piring kosong','N03 Kemasan kosong','N04 Piring dan kertas NIM'],1);
+['Bingka mini','Wadai cincin','Amparan tatak','Dessert box','Donat King','Donat warung'].forEach((n,j)=>{
+let a=[];for(const p of j===3?['K','P']:['P','K'])for(const angle of [90,45,30])a.push('K0'+(j+1)+'_'+p+'_'+angle+'  ·  '+(p==='K'?'Kemasan':'Piring')+' '+angle+'°'+(angle===90&&j<3?' ★ NIM':''));
+section(n+(j===3?' • Jika rusak saat dipindah, lewati P. Tutup terbuka dicatat terpisah.':''),a,0)});
+section('Beberapa objek',['M01 3 bingka 90°','M02 3 cincin 90°','M03 4 King 90°','M04 3 donat warung 45°','M05 3 jenis tradisional 90°','M06 Kedua donat 45°','M07 Semua jenis 90°','M08 Semua jenis 45°'],1);
+section('Occlusion • 90°',['O01 Cincin terpisah','O02 Cincin tumpang sedikit','O03 Cincin tumpang banyak','O04 Donat terpisah','O05 Donat tumpang sedikit','O06 Donat tumpang banyak'],1);
+section('Video • landscape 1080p 30 fps',['V01 Statis 45° • 15 dtk','V02 Tambah 0–4 donat lalu ambil 2 • 90° 30 dtk','V03 Geser masuk dan keluar tengah • 90° 25 dtk','V04 Kamera mendekat lalu geser • 20 dtk','V05 Tutup sebagian lalu pisahkan • 45° 20 dtk','V06 Campur semua jenis • 45° 30 dtk'],2);
+function update(){const done=items.filter(i=>i.checked);document.querySelector('progress').value=done.length;document.querySelector('#count').textContent=['utama','tambahan','video'].map((t,j)=>done.filter(i=>+i.dataset.group===j).length+'/'+[36,18,6][j]+' '+t).join(' · ');
+try{localStorage.setItem(key,JSON.stringify(done.map(i=>i.value)));document.querySelector('#msg').textContent='Centang tersimpan lokal jika browser mendukung. Screenshot sebagai cadangan.'}catch{document.querySelector('#msg').textContent='Penyimpanan nonaktif. Screenshot sebelum menutup.'}}update()
+</script></html>

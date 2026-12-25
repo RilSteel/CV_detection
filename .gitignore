@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pt
+runs/
+outputs/
+data/*/*
+!data/*/.gitkeep
+.env
