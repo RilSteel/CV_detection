@@ -1,9 +1,24 @@
+# Virtual environment
 .venv/
+
+# Python
 __pycache__/
+*.pyc
 .pytest_cache/
+.ipynb_checkpoints/
+
+# Model weights
 *.pt
-runs/
+*.onnx
+
+# Dataset
+data/
+*.zip
+
+# Experiment results
 outputs/
-data/*/*
-!data/*/.gitkeep
+runs/
+
+# Environment
 .env
+.dist/
