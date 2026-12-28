@@ -7,6 +7,7 @@ Developed for the Computer Vision final examination at STMIK Banjarbaru, Case St
 ## Documentation
 
 - [Experimental Journal](jurnal_310124023851.pdf)
+- [Youtube Link](https://youtu.be/SdlcC3nFjg0)
 
 ## Experiment Workflow
 
