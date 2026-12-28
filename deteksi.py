@@ -17,7 +17,7 @@ DATA_INDEX = ROOT / 'data' / 'processed' / 'main_index.csv'
 
 IMG_SIZE = 640
 
-DEVICE = 'CPU'
+DEVICE = 'cpu'
 
 # Conf Project End
 
@@ -39,7 +39,7 @@ parser.add_argument('--conf', type=float, default=0.25)
 args = parser.parse_args()
 
 if not 0 <= args.conf <= 1:
-    parser.error('Confidence harus in between 0 dan 1')
+    parser.error('Confidence must be between 0 and 1.')
     
 # Arg Parser End
 
@@ -49,13 +49,13 @@ if not 0 <= args.conf <= 1:
 df = pd.read_csv(DATA_INDEX)
 
 if len(df) != 54 or not df['photo_id'].is_unique:
-    raise ValueError('Go Check main_index.csv again dude')
+    raise ValueError('Invalid dataset. Expected 54 images with unique photo IDs.')
 
 if args.foto:
     df = df[df['photo_id'] == args.foto.upper()]
     
     if df.empty:
-        parser.error('Photo ID not found..')
+        parser.error('Photo ID not found.')
         
 # Read Dataset End
 

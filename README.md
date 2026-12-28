@@ -4,6 +4,33 @@ A Computer Vision project exploring how pretrained YOLO models detect traditiona
 
 Developed for the Computer Vision final examination at STMIK Banjarbaru, Case Study 20.
 
+## Documentation
+
+- [Experimental Journal](jurnal_310124023851.pdf)
+
+## Experiment Workflow
+
+| Step | File | Purpose |
+|---|---|---|
+| 1 | 00_data_acquisition.ipynb | Dataset acquisition and organization |
+| 2 | 01_data_preparation.ipynb | Dataset validation and metadata preparation |
+| 3 | 02_eda.ipynb | Exploratory data analysis |
+| 4 | deteksi.py | Official batch detection and evidence generation |
+| 5 | 03_image_detection.ipynb | Image detection and model comparison |
+| 6 | 04_video_detection.ipynb | Frame-by-frame video detection |
+| 7 | app.py | Interactive detection interface |
+
+## Data Availability
+
+The original dataset and generated detection outputs
+are excluded from this repository.
+
+The acquisition archive is included in the academic
+submission package.
+
+The Streamlit application can also be used independently
+by uploading an image or video.
+
 ## Dataset
 
 The dataset was collected independently using a smartphone camera. It consists of 54 primary test images and five primary test videos.

@@ -22,3 +22,8 @@ runs/
 # Environment
 .env
 .dist/
+
+# Legacy experiment files
+archive/
+audit.py
+requirements-model.txt
