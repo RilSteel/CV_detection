@@ -1,79 +1,215 @@
-"""Batch YOLO untuk foto sendiri. Gunakan --foto untuk demo satu file."""
-import argparse
-import csv
-from datetime import datetime
 from pathlib import Path
-from statistics import mean
-from audit import PLAN, scan
+from datetime import datetime
+import argparse
+import shutil
+
+import pandas as pd
+from ultralytics import YOLO
+
+# Conf Project
+
+ROOT = Path(__file__).resolve().parent
 
 
-def summary(rows):
-    scores = {"cake": [], "donut": []}
-    for label, score, *_ in rows:
-        scores.setdefault(label, []).append(score)
-    return [(label, len(values), mean(values) if values else None)
-            for label, values in scores.items()]
+NIM = '310124023851'
+
+DATA_INDEX = ROOT / 'data' / 'processed' / 'main_index.csv'
+
+IMG_SIZE = 640
+
+DEVICE = 'CPU'
+
+# Conf Project End
 
 
-def run(model, files, out, conf, log):
-    (out / "hasil").mkdir(parents=True, exist_ok=False)
-    with (out / "rekap.csv").open("w", newline="", encoding="utf8") as a, (
-        out / "boxes.csv").open("w", newline="", encoding="utf8") as b, (
-        out / "sumber_foto.txt").open("w", encoding="utf8") as sources:
-        recap, boxes = csv.writer(a), csv.writer(b)
-        recap.writerow(["sumber", "file", "kelas", "jumlah", "mean_conf"])
-        boxes.writerow(["file", "kelas", "confidence", "x1", "y1", "x2", "y2"])
-        for i, path in enumerate(files, 1):
-            result = model(str(path), conf=conf, verbose=False, save=False)[0]
-            result.save(filename=str(out / "hasil" / path.name))
-            rows = []
-            for box in result.boxes:
-                row = [result.names[int(box.cls.item())], float(box.conf.item()),
-                       *box.xyxy[0].tolist()]
-                rows.append(row)
-                boxes.writerow([path.name, *row])
-            sources.write(f"S{i} {path.name} sendiri\n")
-            parts = []
-            for name, count, avg in summary(rows):
-                recap.writerow([f"S{i}", path.name, name, count, avg])
-                parts.append(f"{name}={count}" + (f" ({avg:.4f})" if count else ""))
-            log(f"S{i} {path.name} | " + " | ".join(parts))
-    log(f"Hasil: {out.resolve()}")
+# Arg Parser
+
+parser = argparse.ArgumentParser()
+
+parser.add_argument('--foto', type=str, default=None)
+
+parser.add_argument(
+    '--model', 
+    choices=['yolo11n.pt', 'yolo11s.pt'], 
+    default='yolo11n.pt'
+)
+
+parser.add_argument('--conf', type=float, default=0.25)
+
+args = parser.parse_args()
+
+if not 0 <= args.conf <= 1:
+    parser.error('Confidence harus in between 0 dan 1')
+    
+# Arg Parser End
 
 
-def main():
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--nim", required=True)
-    parser.add_argument("--model", choices=["yolo11n.pt", "yolo11s.pt"], default="yolo11n.pt")
-    parser.add_argument("--conf", type=float, default=0.25)
-    parser.add_argument("--foto", help="Kode foto utama tanpa ekstensi")
-    args = parser.parse_args()
-    if not args.nim.isdigit() or not 0 <= args.conf <= 1:
-        parser.error("Cek NIM dan threshold 0 sampai 1")
-    found, errors = scan(Path("data/main"))
-    if errors:
-        parser.error("Jalankan python audit.py dan perbaiki file bermasalah")
-    keys = [k for k in PLAN if k in found]
-    if args.foto:
-        if args.foto.upper() not in found:
-            parser.error("Kode foto tidak tersedia")
-        keys = [args.foto.upper()]
-    elif len(keys) < 20:
-        parser.error("Batch utama perlu minimal 20 foto. Gunakan --foto untuk demo.")
-    now = datetime.now()
-    out = Path("outputs") / now.strftime("%Y%m%d_%H%M%S_%f")
-    out.mkdir(parents=True)
-    with (out / "run.log").open("w", encoding="utf8") as f:
-        def log(line):
-            print(line, flush=True)
-            print(line, file=f, flush=True)
-        log(f"NIM : {args.nim}")
-        log(f"Waktu: {now:%d-%m-%Y %H:%M:%S}")
-        log(f"Model {args.model} | conf {args.conf} | total {len(keys)} foto")
-        from ultralytics import YOLO
-        model = YOLO(args.model)
-        run(model, [found[k][0] for k in keys], out, args.conf, log)
+# Read Dataset
+
+df = pd.read_csv(DATA_INDEX)
+
+if len(df) != 54 or not df['photo_id'].is_unique:
+    raise ValueError('Go Check main_index.csv again dude')
+
+if args.foto:
+    df = df[df['photo_id'] == args.foto.upper()]
+    
+    if df.empty:
+        parser.error('Photo ID not found..')
+        
+# Read Dataset End
 
 
-if __name__ == "__main__":
-    main()
+
+#  Identity
+
+now = datetime.now()
+
+print('=' * 60)
+
+print('NIM              :', NIM)
+print('Waktu            :', now.strftime('%d-%m-%Y %H:%M:%S'))
+print('Model            :', args.model)
+print('Confidence       :', args.conf)
+print('Total Foto       :', len(df))
+
+print('=' * 60)
+
+# Identity End
+
+
+
+# Make Output Folder
+
+run_id = now.strftime('%Y%m%d_%H%M%S_%f')
+
+OUTPUT = ROOT / 'outputs' / 'detection' / run_id
+PHOTO_DIR = OUTPUT / 'foto'
+RESULT_DIR = OUTPUT / 'hasil'
+
+PHOTO_DIR.mkdir(parents=True)
+RESULT_DIR.mkdir(parents=True)
+
+# Make Output Folder End
+
+
+
+
+#  Load Model
+
+model = YOLO(args.model)
+
+records = []
+sources = []
+
+# Load Model End
+
+
+
+#  Proses Detect
+
+for row in df.itertuples():
+    
+    image_path = ROOT / row.filepath
+    
+    if not image_path.is_file():
+        raise FileNotFoundError(image_path)
+    
+    result = model.predict(
+        source = str(image_path),
+        conf = args.conf,
+        imgsz = IMG_SIZE,
+        device = DEVICE,
+        verbose = False
+    )[0]
+    
+    result.save(
+        filename = str(RESULT_DIR / row.filename)
+    )
+    
+    shutil.copy2(
+        image_path,
+        PHOTO_DIR / row.filename
+    )
+    
+    sources.append(
+        f'{row.source_id} {row.filename} sendiri'
+    )
+    
+    detections = {
+        'cake' : [],
+        'donut' : []
+    }
+    
+    for box in result.boxes:
+        
+        class_id = int(box.cls.item())
+        class_name = result.names[class_id]
+        confidence = float(box.conf.item())
+        
+        if class_name not in detections:
+            detections[class_name] = []
+            
+        detections[class_name].append(confidence)
+        
+    print(f'\n{row.photo_id} | {row.filename} | {row.source_id}')
+    
+    for class_name, scores in detections.items():
+        
+        count = len(scores)
+        
+        if count > 0:
+            avg_confidence = sum(scores) / count
+            print(
+                f' {class_name} : {count} '
+                f'({avg_confidence:.4f})'
+            )
+        else:
+            avg_confidence = None
+            print(f' {class_name}: 0')
+            
+        records.append({
+            'photo_id': row.photo_id,
+            'source_id': row.source_id,
+            'filename': row.filename,
+            'session': row.session,
+            'food_name': row.food_name,
+            'presentation': row.presentation,
+            'angle': row.angle,
+            'class_name': class_name,
+            'count': count,
+            'mean_confidence': avg_confidence
+        })
+        
+# Proses Detect End
+
+
+# Export Results
+
+df_results = pd.DataFrame(records)
+
+df_results.to_csv(
+    OUTPUT / 'detection_results.csv',
+    index = False,
+    encoding = 'utf-8-sig'
+)
+
+with open(
+    OUTPUT / 'sumber_foto.txt',
+    'w',
+    encoding='utf-8'
+) as file:
+    file.write('\n'.join(sources) + '\n')
+    
+target_results = df_results[df_results['class_name'].isin(['cake', 'donut'])]
+
+print('\n' + '=' * 60)
+print('DETECTION COMPLETED')
+print('\n' + '=' * 60)
+
+print('Total images     :', len(df))
+print('Total detections :', df_results['count'].sum())
+print('Target detections:', target_results['count'].sum())
+print('Output directory :', OUTPUT)
+
+# Export Results End

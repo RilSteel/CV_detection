@@ -1,38 +1,136 @@
-# Wadai Vision Lab | Studi kasus 20
-Bagaimana YOLO pretrained memberi label pada wadai Banjar, dan apakah hasilnya berubah saat kue yang sama dipindah dari piring ke kemasan?
+# Wadai Detection
 
-## Mulai di Windows PowerShell
-Buka folder yang memuat audit.py. Jika menggabungkan dengan repo lama, tinjau README dan .gitignore sebelum menyalin. Gunakan Python 3.11 atau 3.12.
+A Computer Vision project exploring how pretrained YOLO models detect traditional Banjarese cakes, modern cakes, and donuts under different experimental conditions.
+
+Developed for the Computer Vision final examination at STMIK Banjarbaru, Case Study 20.
+
+## Dataset
+
+The dataset was collected independently using a smartphone camera. It consists of 54 primary test images and five primary test videos.
+
+| Session | Experimental condition | Images |
+|---|---|---:|
+| A | Negative samples | 4 |
+| B | Packaged food | 18 |
+| C | Food on a plate | 18 |
+| D | Multiple objects | 8 |
+| E | Occlusion | 6 |
+| Total | | 54 |
+
+## Features
+
+- Image and video object detection
+- YOLO11n and YOLO11s comparison
+- Batch image processing
+- Adjustable confidence threshold
+- Class filtering
+- Detection statistics and visualization
+- CSV export
+- Interactive Streamlit interface
+
+## Project Structure
+
+```text
+CV_detection/
+├── .streamlit/
+│   └── config.toml
+├── data/
+├── notebook/
+│   ├── 00_data_acquisition.ipynb
+│   ├── 01_data_preparation.ipynb
+│   ├── 02_eda.ipynb
+│   ├── 03_image_detection.ipynb
+│   └── 04_video_detection.ipynb
+├── outputs/
+├── tests/
+├── app.py
+├── deteksi.py
+├── requirements.txt
+└── README.md
+```
+
+## Installation
+
+The project was developed using Python 3.13.7 on Windows with CPU inference.
 
 ```powershell
-py -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe -m pytest -q
-.\.venv\Scripts\python.exe audit.py
+git clone https://github.com/RilSteel/CV_detection.git
+cd CV_detection
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
 ```
-Tanpa foto, 0/36 dan 0/18 wajar. Buka outputs/audit.csv untuk melihat semua nama. File itu dibuat ulang saat audit. Simpan catatan pribadi terpisah.
-Buka checklist.html di browser HP untuk sesi lapangan. Coba centang lalu refresh. Jika browser HP hanya menampilkan pratinjau, buka di laptop. Centang tidak terhubung ke audit. Jangan hapus foto asli.
 
-## Sesudah pemotretan
-- Salin foto utama sendiri ke data/main. Satu kue per foto. K01 bingka mini, K02 cincin, K03 amparan tatak, K04 dessert box, K05 Donat King, K06 donat warung.
-- Contoh K01_P_90.jpg dan K01_K_90.jpg memakai bingka yang sama pada sudut 90 derajat. P untuk piring, K untuk kemasan. Sudut lain 45 dan 30. Simpan foto ekstra di folder terpisah. Jangan beri kode P pada kotak terbuka. Catat perubahan dari rencana awal sebelum inference.
-- JPG/JPEG, PNG dan WebP didukung. Untuk HEIC simpan asli dan siapkan salinan format yang didukung, jangan hanya mengganti ekstensi. Sebaiknya pilih JPEG sejak awal untuk foto bukti.
-- Jalankan audit lagi. Cek secara manual minimal 20 foto, sumber sendiri, 3 kertas NIM + nomor kasus + tanggal terbaca, serta duplikat visual. Audit mendeteksi salinan byte identik. Periksa pula folder negative, multiple, occlusion dan videos secara manual. Foto internet hanya di development.
-- Untuk analisis penyajian, bandingkan pasangan dengan sampel dan sudut sama. Laporkan pasangan yang tidak lengkap. Tiga sudut satu kue adalah pengamatan berulang.
+For access to the experiment dataset, use `data_acquisition.zip` from the submission package and place it in `data/incoming/`.
 
-## Inference setelah data siap
+Run notebooks 00 and 01 to prepare the dataset before executing the main detection program. The pretrained model weights are downloaded automatically when first required.
+
+## Usage
+
+### Batch Detection
+
 ```powershell
-.\.venv\Scripts\python.exe -m pip install -r requirements-model.txt
-.\.venv\Scripts\python.exe deteksi.py --nim 310124023851
-.\.venv\Scripts\python.exe deteksi.py --nim 310124023851 --foto K01_P_90
+python deteksi.py
 ```
-Baris kedua untuk batch resmi, ketiga untuk demo terpisah. Pastikan NIM benar. Bobot YOLO11n perlu internet saat pertama kali diunduh. Default conf 0.25. Untuk pembanding tambahkan --model yolo11s.pt dengan threshold sama. Simpan screenshot seluruh jendela terminal dari satu batch lengkap. Jangan gabung dengan demo. Cek jam laptop dan semua nama file. Setiap run menghasilkan folder baru dalam outputs, dengan hasil anotasi, log, rekap per kelas, koordinat boxes dan sumber_foto.txt untuk salinan foto sendiri. Kode S mengikuti urutan run, gunakan kode batch resmi untuk jurnal.
-Semua kelas dipertahankan. Mean confidence kosong saat jumlah nol. Periksa posisi box untuk membedakan label pada kue dari label pada wadah. Jumlah box otomatis tidak mengukur akurasi. Jangan buang kegagalan. Tidak ada hasil eksperimen dalam paket ini.
 
-## Cara mempelajari kode
-1. Baca PLAN, scan dan pairs pada audit.py. Prediksi hasil jika hanya K01_P_90 dan K02_K_90 yang ada, lalu cek test_pair.
-2. Baca summary pada deteksi.py dan test_summary. Dua score cake 0.5 dan 1 memberi mean 0.75. Donut tanpa box tidak memiliki mean.
-3. Ikuti run dari model ke result.boxes, anotasi, CSV dan log. Test tanpa deteksi memakai stub sementara. Tes ini tidak mengunduh bobot atau menilai model.
-4. Setelah menjalankan sendiri, pilih 5–10 baris inti termasuk NIM dan waktu untuk jurnal. Catat error asli dan screenshot saat terjadi. Susun ZIP tugas terpisah sesuai panduan. Tinjau izin dan privasi sebelum publikasi GitHub.
+### Single Image Detection
 
-Tahap ini mencakup audit, checklist, CLI dan pengujian dasar. GUI, API, Docker, webcam/video inference, ROI, alert, filter kelas dan benchmark belum diimplementasikan.
+```powershell
+python deteksi.py --foto C16
+```
+
+### Model and Confidence Configuration
+
+```powershell
+python deteksi.py --model yolo11s.pt --conf 0.35
+```
+
+### Streamlit Application
+
+```powershell
+python -m streamlit run app.py
+```
+
+### Dataset Validation
+
+Run after data preparation.
+
+```powershell
+python -m pytest -q
+```
+
+## Image Detection Results
+
+Both pretrained models were evaluated using 54 test images with a confidence threshold of 0.25 and an inference image size of 640.
+
+| Metric | YOLO11n | YOLO11s |
+|---|---:|---:|
+| Total detections | 96 | 92 |
+| Target detections | 41 | 42 |
+| Mean target confidence | 0.6865 | 0.6788 |
+| Average inference time | 71.49 ms | 129.76 ms |
+
+YOLO11n was selected as the primary model because of its lower inference time.
+
+## Video Detection Results
+
+Five videos containing 3,185 frames were processed using YOLO11n. A total of 2,759 frames (86.62%) contained at least one target-class detection.
+
+## Findings
+
+- Wadai Cincin consistently produced donut predictions in sessions B and C.
+- Amparan Tatak produced cake predictions when presented on a plate.
+- Bingka Mini did not produce cake or donut predictions in sessions B and C.
+- Target-class detections were present in 33.33% of packaged food images and 55.56% of plated food images.
+
+## Limitations
+
+The pretrained models use COCO classes and do not contain dedicated classes for traditional Banjarese cakes. Detection counts and confidence scores are descriptive results. They do not constitute accuracy or mAP measurements because ground-truth bounding box annotations were not provided.
+
+## Author
+
+Nazril Anbiya Rasyada
+
+STMIK Banjarbaru — Informatics
+
+Computer Vision Final Examination, 2026
