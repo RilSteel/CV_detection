@@ -1,0 +1,73 @@
+photo_id,source_id,filename,model,session,scenario,food_name,presentation,angle,food_count,total_objects,inference_ms,prediction,target_count,target_detected
+B01,S5,B01_K01_K_Atas_Bingka_Mini_NIM.webp,YOLO11n,B,packaged,Bingka Mini,packaged,top,1,2,61.30750000011176,"cup, bowl",0,False
+B02,S6,B02_K01_K_Miring_Bingka_Mini.webp,YOLO11n,B,packaged,Bingka Mini,packaged,oblique,1,0,74.65389999561012,No detection,0,False
+B03,S7,B03_K01_K_Rendah_Bingka_Mini.webp,YOLO11n,B,packaged,Bingka Mini,packaged,low,1,0,72.994300047867,No detection,0,False
+B04,S8,B04_K02_K_Atas_Wadai_Cincin_NIM.webp,YOLO11n,B,packaged,Wadai Cincin,packaged,top,1,1,72.28980003856122,donut,1,True
+B05,S9,B05_K02_K_Miring_Wadai_Cincin.webp,YOLO11n,B,packaged,Wadai Cincin,packaged,oblique,1,2,76.22120005544275,"donut, dining table",1,True
+B06,S10,B06_K02_K_Rendah_Wadai_Cincin.webp,YOLO11n,B,packaged,Wadai Cincin,packaged,low,1,1,243.2949000503868,donut,1,True
+B07,S11,B07_K03_K_Atas_Amparan_Tatak.webp,YOLO11n,B,packaged,Amparan Tatak,packaged,top,1,0,54.0492000291124,No detection,0,False
+B08,S12,B08_K03_K_Miring_Amparan_Tatak.webp,YOLO11n,B,packaged,Amparan Tatak,packaged,oblique,1,2,81.95500005967915,"sandwich, dining table",0,False
+B09,S13,B09_K03_K_Rendah_Amparan_Tatak.webp,YOLO11n,B,packaged,Amparan Tatak,packaged,low,1,3,48.52800001390278,"fork, spoon, dining table",0,False
+B10,S14,B10_K04_K_Atas_Chocolate_Cake.webp,YOLO11n,B,packaged,Chocolate Cake,packaged,top,1,1,75.73059992864728,bowl,0,False
+B11,S15,B11_K04_K_Miring_Chocolate_Cake.webp,YOLO11n,B,packaged,Chocolate Cake,packaged,oblique,1,3,78.63639993593097,"bowl, dining table, carrot",0,False
+B12,S16,B12_K04_K_Rendah_Chocolate_Cake.webp,YOLO11n,B,packaged,Chocolate Cake,packaged,low,1,2,60.327099985443056,"hot dog, person",0,False
+B13,S17,B13_K05_K_Atas_Donat_King.webp,YOLO11n,B,packaged,Donat King,packaged,top,1,0,91.2352999439463,No detection,0,False
+B14,S18,B14_K05_K_Miring_Donat_King.webp,YOLO11n,B,packaged,Donat King,packaged,oblique,1,2,83.24539999011904,"dining table, broccoli",0,False
+B15,S19,B15_K05_K_Rendah_Donat_King.webp,YOLO11n,B,packaged,Donat King,packaged,low,1,2,72.60790001600981,"knife, sandwich",0,False
+B16,S20,B16_K06_K_Atas_Donat_Warung_NIM.webp,YOLO11n,B,packaged,Donat Warung,packaged,top,1,1,74.61700006388128,cake,1,True
+B17,S21,B17_K06_K_Miring_Donat_Warung.webp,YOLO11n,B,packaged,Donat Warung,packaged,oblique,1,2,72.1738999709487,"cake, dining table",1,True
+B18,S22,B18_K06_K_Rendah_Donat_Warung.webp,YOLO11n,B,packaged,Donat Warung,packaged,low,1,1,73.38610000442713,cake,1,True
+C01,S23,C01_K01_P_Atas_Bingka_Mini_NIM.jpg,YOLO11n,C,unwrapped,Bingka Mini,plate,top,1,0,45.690400060266256,No detection,0,False
+C02,S24,C02_K01_P_Miring_Bingka_Mini.webp,YOLO11n,C,unwrapped,Bingka Mini,plate,oblique,1,1,48.68460004217923,bowl,0,False
+C03,S25,C03_K01_P_Rendah_Bingka_Mini.webp,YOLO11n,C,unwrapped,Bingka Mini,plate,low,1,2,55.94959994778037,"broccoli, dining table",0,False
+C04,S26,C04_K02_P_Atas_Wadai_Cincin_NIM.webp,YOLO11n,C,unwrapped,Wadai Cincin,plate,top,1,2,55.30769994948059,"donut, toilet",1,True
+C05,S27,C05_K02_P_Miring_Wadai_Cincin.webp,YOLO11n,C,unwrapped,Wadai Cincin,plate,oblique,1,1,69.53999993856996,donut,1,True
+C06,S28,C06_K02_P_Rendah_Wadai_Cincin.webp,YOLO11n,C,unwrapped,Wadai Cincin,plate,low,1,1,57.836499996483326,donut,1,True
+C07,S29,C07_K03_P_Atas_Amparan_Tatak.webp,YOLO11n,C,unwrapped,Amparan Tatak,plate,top,1,2,77.94430002104491,"cake, dining table",1,True
+C08,S30,C08_K03_P_Miring_Amparan_Tatak.webp,YOLO11n,C,unwrapped,Amparan Tatak,plate,oblique,1,2,115.22789997979999,"cake, dining table",1,True
+C09,S31,C09_K03_P_Rendah_Amparan_Tatak.webp,YOLO11n,C,unwrapped,Amparan Tatak,plate,low,1,2,64.57089993637055,"cake, dining table",1,True
+C10,S32,C10_K04_P_Atas_Chocolate_Cake_NIM.jpg,YOLO11n,C,unwrapped,Chocolate Cake,plate,top,1,2,47.70450002979487,"bowl, cake",1,True
+C11,S33,C11_K04_P_Miring_Chocolate_Cake.jpg,YOLO11n,C,unwrapped,Chocolate Cake,plate,oblique,1,2,46.119000064209104,"cake, dining table",1,True
+C12,S34,C12_K04_P_Rendah_Chocolate_Cake.webp,YOLO11n,C,unwrapped,Chocolate Cake,plate,low,1,1,51.45349993836135,cake,1,True
+C13,S35,C13_K05_P_Atas_Donat_King.webp,YOLO11n,C,unwrapped,Donat King,plate,top,1,1,92.82379993237555,dining table,0,False
+C14,S36,C14_K05_P_Miring_Donat_King.webp,YOLO11n,C,unwrapped,Donat King,plate,oblique,1,2,57.907699956558645,"dining table, sandwich",0,False
+C15,S37,C15_K05_P_Rendah_Donat_King.webp,YOLO11n,C,unwrapped,Donat King,plate,low,1,1,67.95920000877231,dining table,0,False
+C16,S38,C16_K06_P_Atas_Donat_Warung_NIM.jpg,YOLO11n,C,unwrapped,Donat Warung,plate,top,1,2,61.29220000002533,"bowl, cake",1,True
+C17,S39,C17_K06_P_Miring_Donat_Warung.webp,YOLO11n,C,unwrapped,Donat Warung,plate,oblique,1,3,45.21020001266152,"spoon, bowl, dining table",0,False
+C18,S40,C18_K06_P_Rendah_Donat_Warung.webp,YOLO11n,C,unwrapped,Donat Warung,plate,low,1,1,188.68360004853457,dining table,0,False
+B01,S5,B01_K01_K_Atas_Bingka_Mini_NIM.webp,YOLO11s,B,packaged,Bingka Mini,packaged,top,1,1,133.03530006669462,bowl,0,False
+B02,S6,B02_K01_K_Miring_Bingka_Mini.webp,YOLO11s,B,packaged,Bingka Mini,packaged,oblique,1,1,136.56589994207025,bowl,0,False
+B03,S7,B03_K01_K_Rendah_Bingka_Mini.webp,YOLO11s,B,packaged,Bingka Mini,packaged,low,1,1,109.44349993951619,broccoli,0,False
+B04,S8,B04_K02_K_Atas_Wadai_Cincin_NIM.webp,YOLO11s,B,packaged,Wadai Cincin,packaged,top,1,1,111.72479996457696,donut,1,True
+B05,S9,B05_K02_K_Miring_Wadai_Cincin.webp,YOLO11s,B,packaged,Wadai Cincin,packaged,oblique,1,1,136.60770002752542,donut,1,True
+B06,S10,B06_K02_K_Rendah_Wadai_Cincin.webp,YOLO11s,B,packaged,Wadai Cincin,packaged,low,1,0,135.17909997608513,No detection,0,False
+B07,S11,B07_K03_K_Atas_Amparan_Tatak.webp,YOLO11s,B,packaged,Amparan Tatak,packaged,top,1,0,144.80609993916005,No detection,0,False
+B08,S12,B08_K03_K_Miring_Amparan_Tatak.webp,YOLO11s,B,packaged,Amparan Tatak,packaged,oblique,1,2,157.18849992845207,"sandwich, fork",0,False
+B09,S13,B09_K03_K_Rendah_Amparan_Tatak.webp,YOLO11s,B,packaged,Amparan Tatak,packaged,low,1,3,104.906199965626,"fork, cake, cake",2,True
+B10,S14,B10_K04_K_Atas_Chocolate_Cake.webp,YOLO11s,B,packaged,Chocolate Cake,packaged,top,1,1,123.95329994615167,bowl,0,False
+B11,S15,B11_K04_K_Miring_Chocolate_Cake.webp,YOLO11s,B,packaged,Chocolate Cake,packaged,oblique,1,1,126.37360009830445,bowl,0,False
+B12,S16,B12_K04_K_Rendah_Chocolate_Cake.webp,YOLO11s,B,packaged,Chocolate Cake,packaged,low,1,1,134.0388999087736,bowl,0,False
+B13,S17,B13_K05_K_Atas_Donat_King.webp,YOLO11s,B,packaged,Donat King,packaged,top,1,0,134.71240003127605,No detection,0,False
+B14,S18,B14_K05_K_Miring_Donat_King.webp,YOLO11s,B,packaged,Donat King,packaged,oblique,1,1,125.0792999053374,dining table,0,False
+B15,S19,B15_K05_K_Rendah_Donat_King.webp,YOLO11s,B,packaged,Donat King,packaged,low,1,1,140.21859993226826,dining table,0,False
+B16,S20,B16_K06_K_Atas_Donat_Warung_NIM.webp,YOLO11s,B,packaged,Donat Warung,packaged,top,1,1,131.79559994023293,cake,1,True
+B17,S21,B17_K06_K_Miring_Donat_Warung.webp,YOLO11s,B,packaged,Donat Warung,packaged,oblique,1,1,142.00339990202338,cake,1,True
+B18,S22,B18_K06_K_Rendah_Donat_Warung.webp,YOLO11s,B,packaged,Donat Warung,packaged,low,1,1,236.62739992141724,cake,1,True
+C01,S23,C01_K01_P_Atas_Bingka_Mini_NIM.jpg,YOLO11s,C,unwrapped,Bingka Mini,plate,top,1,1,138.96770006977022,bowl,0,False
+C02,S24,C02_K01_P_Miring_Bingka_Mini.webp,YOLO11s,C,unwrapped,Bingka Mini,plate,oblique,1,1,104.88679993432015,bowl,0,False
+C03,S25,C03_K01_P_Rendah_Bingka_Mini.webp,YOLO11s,C,unwrapped,Bingka Mini,plate,low,1,2,233.3228999050334,"bowl, broccoli",0,False
+C04,S26,C04_K02_P_Atas_Wadai_Cincin_NIM.webp,YOLO11s,C,unwrapped,Wadai Cincin,plate,top,1,1,122.93150008190423,donut,1,True
+C05,S27,C05_K02_P_Miring_Wadai_Cincin.webp,YOLO11s,C,unwrapped,Wadai Cincin,plate,oblique,1,1,138.42790003400296,donut,1,True
+C06,S28,C06_K02_P_Rendah_Wadai_Cincin.webp,YOLO11s,C,unwrapped,Wadai Cincin,plate,low,1,2,109.0562999015674,"donut, dining table",1,True
+C07,S29,C07_K03_P_Atas_Amparan_Tatak.webp,YOLO11s,C,unwrapped,Amparan Tatak,plate,top,1,2,171.58339999150485,"dining table, cake",1,True
+C08,S30,C08_K03_P_Miring_Amparan_Tatak.webp,YOLO11s,C,unwrapped,Amparan Tatak,plate,oblique,1,2,114.67479995917529,"bird, dining table",0,False
+C09,S31,C09_K03_P_Rendah_Amparan_Tatak.webp,YOLO11s,C,unwrapped,Amparan Tatak,plate,low,1,3,212.06890000030398,"sandwich, dining table, cake",1,True
+C10,S32,C10_K04_P_Atas_Chocolate_Cake_NIM.jpg,YOLO11s,C,unwrapped,Chocolate Cake,plate,top,1,1,145.4812999581918,bowl,0,False
+C11,S33,C11_K04_P_Miring_Chocolate_Cake.jpg,YOLO11s,C,unwrapped,Chocolate Cake,plate,oblique,1,1,99.7874999884516,cake,1,True
+C12,S34,C12_K04_P_Rendah_Chocolate_Cake.webp,YOLO11s,C,unwrapped,Chocolate Cake,plate,low,1,1,104.29630009457469,cake,1,True
+C13,S35,C13_K05_P_Atas_Donat_King.webp,YOLO11s,C,unwrapped,Donat King,plate,top,1,1,134.25730005837977,dining table,0,False
+C14,S36,C14_K05_P_Miring_Donat_King.webp,YOLO11s,C,unwrapped,Donat King,plate,oblique,1,1,211.0864999704063,broccoli,0,False
+C15,S37,C15_K05_P_Rendah_Donat_King.webp,YOLO11s,C,unwrapped,Donat King,plate,low,1,2,101.79840005002916,"sandwich, dining table",0,False
+C16,S38,C16_K06_P_Atas_Donat_Warung_NIM.jpg,YOLO11s,C,unwrapped,Donat Warung,plate,top,1,3,144.23959993291646,"bowl, cake, book",1,True
+C17,S39,C17_K06_P_Miring_Donat_Warung.webp,YOLO11s,C,unwrapped,Donat Warung,plate,oblique,1,3,100.63929995521903,"orange, bowl, orange",0,False
+C18,S40,C18_K06_P_Rendah_Donat_Warung.webp,YOLO11s,C,unwrapped,Donat Warung,plate,low,1,1,105.39859998971224,donut,1,True

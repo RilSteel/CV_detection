@@ -1,0 +1,55 @@
+﻿photo_id,source_id,filename,cake,donut,other_objects
+A01,S1,A01_Latar_Kosong.webp,0,0,-
+A02,S2,A02_Piring_Polos.jpg,0,0,toilet 1 (0.89)
+A03,S3,A03_Piring_Motif.jpg,0,0,toilet 1 (0.59)
+A04,S4,A04_Kemasan_Kosong.webp,0,0,microwave 1 (0.26)
+B01,S5,B01_K01_K_Atas_Bingka_Mini_NIM.webp,0,0,"cup 1 (0.29), bowl 1 (0.26)"
+B02,S6,B02_K01_K_Miring_Bingka_Mini.webp,0,0,-
+B03,S7,B03_K01_K_Rendah_Bingka_Mini.webp,0,0,-
+B04,S8,B04_K02_K_Atas_Wadai_Cincin_NIM.webp,0,1 (0.80),-
+B05,S9,B05_K02_K_Miring_Wadai_Cincin.webp,0,1 (0.92),dining table 1 (0.29)
+B06,S10,B06_K02_K_Rendah_Wadai_Cincin.webp,0,1 (0.78),-
+B07,S11,B07_K03_K_Atas_Amparan_Tatak.webp,0,0,-
+B08,S12,B08_K03_K_Miring_Amparan_Tatak.webp,0,0,"sandwich 1 (0.61), dining table 1 (0.39)"
+B09,S13,B09_K03_K_Rendah_Amparan_Tatak.webp,0,0,"fork 1 (0.49), spoon 1 (0.47), dining table 1 (0.39)"
+B10,S14,B10_K04_K_Atas_Chocolate_Cake.webp,0,0,bowl 1 (0.62)
+B11,S15,B11_K04_K_Miring_Chocolate_Cake.webp,0,0,"bowl 1 (0.86), dining table 1 (0.36), carrot 1 (0.30)"
+B12,S16,B12_K04_K_Rendah_Chocolate_Cake.webp,0,0,"hot dog 1 (0.65), person 1 (0.28)"
+B13,S17,B13_K05_K_Atas_Donat_King.webp,0,0,-
+B14,S18,B14_K05_K_Miring_Donat_King.webp,0,0,"dining table 1 (0.25), broccoli 1 (0.25)"
+B15,S19,B15_K05_K_Rendah_Donat_King.webp,0,0,"knife 1 (0.51), sandwich 1 (0.34)"
+B16,S20,B16_K06_K_Atas_Donat_Warung_NIM.webp,1 (0.69),0,-
+B17,S21,B17_K06_K_Miring_Donat_Warung.webp,1 (0.65),0,dining table 1 (0.33)
+B18,S22,B18_K06_K_Rendah_Donat_Warung.webp,1 (0.47),0,-
+C01,S23,C01_K01_P_Atas_Bingka_Mini_NIM.jpg,0,0,-
+C02,S24,C02_K01_P_Miring_Bingka_Mini.webp,0,0,bowl 1 (0.49)
+C03,S25,C03_K01_P_Rendah_Bingka_Mini.webp,0,0,"broccoli 1 (0.73), dining table 1 (0.25)"
+C04,S26,C04_K02_P_Atas_Wadai_Cincin_NIM.webp,0,1 (0.83),toilet 1 (0.54)
+C05,S27,C05_K02_P_Miring_Wadai_Cincin.webp,0,1 (0.95),-
+C06,S28,C06_K02_P_Rendah_Wadai_Cincin.webp,0,1 (0.93),-
+C07,S29,C07_K03_P_Atas_Amparan_Tatak.webp,1 (0.53),0,dining table 1 (0.43)
+C08,S30,C08_K03_P_Miring_Amparan_Tatak.webp,1 (0.49),0,dining table 1 (0.30)
+C09,S31,C09_K03_P_Rendah_Amparan_Tatak.webp,1 (0.77),0,dining table 1 (0.49)
+C10,S32,C10_K04_P_Atas_Chocolate_Cake_NIM.jpg,1 (0.41),0,bowl 1 (0.55)
+C11,S33,C11_K04_P_Miring_Chocolate_Cake.jpg,1 (0.78),0,dining table 1 (0.33)
+C12,S34,C12_K04_P_Rendah_Chocolate_Cake.webp,1 (0.43),0,-
+C13,S35,C13_K05_P_Atas_Donat_King.webp,0,0,dining table 1 (0.34)
+C14,S36,C14_K05_P_Miring_Donat_King.webp,0,0,"dining table 1 (0.50), sandwich 1 (0.27)"
+C15,S37,C15_K05_P_Rendah_Donat_King.webp,0,0,dining table 1 (0.64)
+C16,S38,C16_K06_P_Atas_Donat_Warung_NIM.jpg,1 (0.44),0,bowl 1 (0.50)
+C17,S39,C17_K06_P_Miring_Donat_Warung.webp,0,0,"spoon 1 (0.36), bowl 1 (0.35), dining table 1 (0.32)"
+C18,S40,C18_K06_P_Rendah_Donat_Warung.webp,0,0,dining table 1 (0.38)
+D01,S41,D01_Bingka_Mini.webp,0,0,dining table 1 (0.45)
+D02,S42,D02_Wadai_Cincin.webp,0,3 (0.93),dining table 1 (0.28)
+D03,S43,D03_Donat_King.webp,0,3 (0.82),dining table 1 (0.31)
+D04,S44,D04_Donat_Warung_Miring.webp,0,0,"sandwich 1 (0.59), dining table 1 (0.49)"
+D05,S45,D05_Kue_Tradisional.webp,0,1 (0.87),dining table 1 (0.27)
+D06,S46,D06_King_dan_Warung_Atas.jpg,2 (0.44),0,dining table 1 (0.34)
+D07,S47,D07_Enam_Jenis_Atas.jpg,1 (0.53),3 (0.58),dining table 1 (0.40)
+D08,S48,D08_Enam_Jenis_Miring.jpg,2 (0.53),2 (0.71),dining table 1 (0.31)
+E01,S49,E01_Wadai_Cincin_Terpisah.webp,0,2 (0.92),dining table 1 (0.34)
+E02,S50,E02_Wadai_Cincin_Tertutup_Sebagian.webp,0,2 (0.85),dining table 1 (0.66)
+E03,S51,E03_Wadai_Cincin_Tertutup_Lebih_Banyak.webp,0,1 (0.86),dining table 1 (0.64)
+E04,S52,E04_Donat_Warung_Terpisah.webp,1 (0.27),0,dining table 1 (0.33)
+E05,S53,E05_Donat_Warung_Tertutup_Sebagian.webp,1 (0.31),0,dining table 1 (0.62)
+E06,S54,E06_Donat_Warung_Tertutup_Lebih_Banyak.webp,1 (0.56),0,dining table 1 (0.37)

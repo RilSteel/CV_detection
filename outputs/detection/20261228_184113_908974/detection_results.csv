@@ -1,0 +1,4 @@
+﻿photo_id,source_id,filename,session,food_name,presentation,angle,class_name,count,mean_confidence
+C16,S38,C16_K06_P_Atas_Donat_Warung_NIM.jpg,C,Donat Warung,plate,top,cake,1,0.4448671340942383
+C16,S38,C16_K06_P_Atas_Donat_Warung_NIM.jpg,C,Donat Warung,plate,top,donut,0,
+C16,S38,C16_K06_P_Atas_Donat_Warung_NIM.jpg,C,Donat Warung,plate,top,bowl,1,0.4999443292617798

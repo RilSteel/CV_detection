@@ -1,0 +1,5 @@
+model,class_name,total_detections,mean_confidence
+YOLO11n,cake,18,0.5144295460648007
+YOLO11n,donut,23,0.821082520744075
+YOLO11s,cake,16,0.5013880543410778
+YOLO11s,donut,26,0.7880234248363055

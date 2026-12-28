@@ -16,7 +16,7 @@ data/
 *.zip
 
 # Experiment results
-outputs/
+# outputs/
 runs/
 
 # Environment

@@ -1,0 +1,37 @@
+photo_id,food_name,presentation,angle,food_count,YOLO11n,YOLO11s
+B09,Amparan Tatak,packaged,low,1,"fork, spoon, dining table","fork, cake, cake"
+C09,Amparan Tatak,plate,low,1,"cake, dining table","sandwich, dining table, cake"
+B08,Amparan Tatak,packaged,oblique,1,"sandwich, dining table","sandwich, fork"
+C08,Amparan Tatak,plate,oblique,1,"cake, dining table","bird, dining table"
+B07,Amparan Tatak,packaged,top,1,No detection,No detection
+C07,Amparan Tatak,plate,top,1,"cake, dining table","dining table, cake"
+B03,Bingka Mini,packaged,low,1,No detection,broccoli
+C03,Bingka Mini,plate,low,1,"broccoli, dining table","bowl, broccoli"
+B02,Bingka Mini,packaged,oblique,1,No detection,bowl
+C02,Bingka Mini,plate,oblique,1,bowl,bowl
+B01,Bingka Mini,packaged,top,1,"cup, bowl",bowl
+C01,Bingka Mini,plate,top,1,No detection,bowl
+B12,Chocolate Cake,packaged,low,1,"hot dog, person",bowl
+C12,Chocolate Cake,plate,low,1,cake,cake
+B11,Chocolate Cake,packaged,oblique,1,"bowl, dining table, carrot",bowl
+C11,Chocolate Cake,plate,oblique,1,"cake, dining table",cake
+B10,Chocolate Cake,packaged,top,1,bowl,bowl
+C10,Chocolate Cake,plate,top,1,"bowl, cake",bowl
+B15,Donat King,packaged,low,1,"knife, sandwich",dining table
+C15,Donat King,plate,low,1,dining table,"sandwich, dining table"
+B14,Donat King,packaged,oblique,1,"dining table, broccoli",dining table
+C14,Donat King,plate,oblique,1,"dining table, sandwich",broccoli
+B13,Donat King,packaged,top,1,No detection,No detection
+C13,Donat King,plate,top,1,dining table,dining table
+B18,Donat Warung,packaged,low,1,cake,cake
+C18,Donat Warung,plate,low,1,dining table,donut
+B17,Donat Warung,packaged,oblique,1,"cake, dining table",cake
+C17,Donat Warung,plate,oblique,1,"spoon, bowl, dining table","orange, bowl, orange"
+B16,Donat Warung,packaged,top,1,cake,cake
+C16,Donat Warung,plate,top,1,"bowl, cake","bowl, cake, book"
+B06,Wadai Cincin,packaged,low,1,donut,No detection
+C06,Wadai Cincin,plate,low,1,donut,"donut, dining table"
+B05,Wadai Cincin,packaged,oblique,1,"donut, dining table",donut
+C05,Wadai Cincin,plate,oblique,1,donut,donut
+B04,Wadai Cincin,packaged,top,1,donut,donut
+C04,Wadai Cincin,plate,top,1,"donut, toilet",donut

@@ -1,0 +1,164 @@
+﻿photo_id,source_id,filename,session,food_name,presentation,angle,class_name,count,mean_confidence
+A01,S1,A01_Latar_Kosong.webp,A,,,,cake,0,
+A01,S1,A01_Latar_Kosong.webp,A,,,,donut,0,
+A02,S2,A02_Piring_Polos.jpg,A,,,,cake,0,
+A02,S2,A02_Piring_Polos.jpg,A,,,,donut,0,
+A02,S2,A02_Piring_Polos.jpg,A,,,,toilet,1,0.8894180655479431
+A03,S3,A03_Piring_Motif.jpg,A,,,,cake,0,
+A03,S3,A03_Piring_Motif.jpg,A,,,,donut,0,
+A03,S3,A03_Piring_Motif.jpg,A,,,,toilet,1,0.5900412201881409
+A04,S4,A04_Kemasan_Kosong.webp,A,,,,cake,0,
+A04,S4,A04_Kemasan_Kosong.webp,A,,,,donut,0,
+A04,S4,A04_Kemasan_Kosong.webp,A,,,,microwave,1,0.2632245123386383
+B01,S5,B01_K01_K_Atas_Bingka_Mini_NIM.webp,B,Bingka Mini,packaged,top,cake,0,
+B01,S5,B01_K01_K_Atas_Bingka_Mini_NIM.webp,B,Bingka Mini,packaged,top,donut,0,
+B01,S5,B01_K01_K_Atas_Bingka_Mini_NIM.webp,B,Bingka Mini,packaged,top,cup,1,0.2874501049518585
+B01,S5,B01_K01_K_Atas_Bingka_Mini_NIM.webp,B,Bingka Mini,packaged,top,bowl,1,0.260377436876297
+B02,S6,B02_K01_K_Miring_Bingka_Mini.webp,B,Bingka Mini,packaged,oblique,cake,0,
+B02,S6,B02_K01_K_Miring_Bingka_Mini.webp,B,Bingka Mini,packaged,oblique,donut,0,
+B03,S7,B03_K01_K_Rendah_Bingka_Mini.webp,B,Bingka Mini,packaged,low,cake,0,
+B03,S7,B03_K01_K_Rendah_Bingka_Mini.webp,B,Bingka Mini,packaged,low,donut,0,
+B04,S8,B04_K02_K_Atas_Wadai_Cincin_NIM.webp,B,Wadai Cincin,packaged,top,cake,0,
+B04,S8,B04_K02_K_Atas_Wadai_Cincin_NIM.webp,B,Wadai Cincin,packaged,top,donut,1,0.796178936958313
+B05,S9,B05_K02_K_Miring_Wadai_Cincin.webp,B,Wadai Cincin,packaged,oblique,cake,0,
+B05,S9,B05_K02_K_Miring_Wadai_Cincin.webp,B,Wadai Cincin,packaged,oblique,donut,1,0.9195409417152405
+B05,S9,B05_K02_K_Miring_Wadai_Cincin.webp,B,Wadai Cincin,packaged,oblique,dining table,1,0.2872530519962311
+B06,S10,B06_K02_K_Rendah_Wadai_Cincin.webp,B,Wadai Cincin,packaged,low,cake,0,
+B06,S10,B06_K02_K_Rendah_Wadai_Cincin.webp,B,Wadai Cincin,packaged,low,donut,1,0.7754240036010742
+B07,S11,B07_K03_K_Atas_Amparan_Tatak.webp,B,Amparan Tatak,packaged,top,cake,0,
+B07,S11,B07_K03_K_Atas_Amparan_Tatak.webp,B,Amparan Tatak,packaged,top,donut,0,
+B08,S12,B08_K03_K_Miring_Amparan_Tatak.webp,B,Amparan Tatak,packaged,oblique,cake,0,
+B08,S12,B08_K03_K_Miring_Amparan_Tatak.webp,B,Amparan Tatak,packaged,oblique,donut,0,
+B08,S12,B08_K03_K_Miring_Amparan_Tatak.webp,B,Amparan Tatak,packaged,oblique,sandwich,1,0.6084413528442383
+B08,S12,B08_K03_K_Miring_Amparan_Tatak.webp,B,Amparan Tatak,packaged,oblique,dining table,1,0.3947245478630066
+B09,S13,B09_K03_K_Rendah_Amparan_Tatak.webp,B,Amparan Tatak,packaged,low,cake,0,
+B09,S13,B09_K03_K_Rendah_Amparan_Tatak.webp,B,Amparan Tatak,packaged,low,donut,0,
+B09,S13,B09_K03_K_Rendah_Amparan_Tatak.webp,B,Amparan Tatak,packaged,low,fork,1,0.48571786284446716
+B09,S13,B09_K03_K_Rendah_Amparan_Tatak.webp,B,Amparan Tatak,packaged,low,spoon,1,0.46512529253959656
+B09,S13,B09_K03_K_Rendah_Amparan_Tatak.webp,B,Amparan Tatak,packaged,low,dining table,1,0.39102742075920105
+B10,S14,B10_K04_K_Atas_Chocolate_Cake.webp,B,Chocolate Cake,packaged,top,cake,0,
+B10,S14,B10_K04_K_Atas_Chocolate_Cake.webp,B,Chocolate Cake,packaged,top,donut,0,
+B10,S14,B10_K04_K_Atas_Chocolate_Cake.webp,B,Chocolate Cake,packaged,top,bowl,1,0.6246193647384644
+B11,S15,B11_K04_K_Miring_Chocolate_Cake.webp,B,Chocolate Cake,packaged,oblique,cake,0,
+B11,S15,B11_K04_K_Miring_Chocolate_Cake.webp,B,Chocolate Cake,packaged,oblique,donut,0,
+B11,S15,B11_K04_K_Miring_Chocolate_Cake.webp,B,Chocolate Cake,packaged,oblique,bowl,1,0.8582749962806702
+B11,S15,B11_K04_K_Miring_Chocolate_Cake.webp,B,Chocolate Cake,packaged,oblique,dining table,1,0.3580845594406128
+B11,S15,B11_K04_K_Miring_Chocolate_Cake.webp,B,Chocolate Cake,packaged,oblique,carrot,1,0.29534026980400085
+B12,S16,B12_K04_K_Rendah_Chocolate_Cake.webp,B,Chocolate Cake,packaged,low,cake,0,
+B12,S16,B12_K04_K_Rendah_Chocolate_Cake.webp,B,Chocolate Cake,packaged,low,donut,0,
+B12,S16,B12_K04_K_Rendah_Chocolate_Cake.webp,B,Chocolate Cake,packaged,low,hot dog,1,0.6522414088249207
+B12,S16,B12_K04_K_Rendah_Chocolate_Cake.webp,B,Chocolate Cake,packaged,low,person,1,0.2805315852165222
+B13,S17,B13_K05_K_Atas_Donat_King.webp,B,Donat King,packaged,top,cake,0,
+B13,S17,B13_K05_K_Atas_Donat_King.webp,B,Donat King,packaged,top,donut,0,
+B14,S18,B14_K05_K_Miring_Donat_King.webp,B,Donat King,packaged,oblique,cake,0,
+B14,S18,B14_K05_K_Miring_Donat_King.webp,B,Donat King,packaged,oblique,donut,0,
+B14,S18,B14_K05_K_Miring_Donat_King.webp,B,Donat King,packaged,oblique,dining table,1,0.25278860330581665
+B14,S18,B14_K05_K_Miring_Donat_King.webp,B,Donat King,packaged,oblique,broccoli,1,0.25058940052986145
+B15,S19,B15_K05_K_Rendah_Donat_King.webp,B,Donat King,packaged,low,cake,0,
+B15,S19,B15_K05_K_Rendah_Donat_King.webp,B,Donat King,packaged,low,donut,0,
+B15,S19,B15_K05_K_Rendah_Donat_King.webp,B,Donat King,packaged,low,knife,1,0.5131381750106812
+B15,S19,B15_K05_K_Rendah_Donat_King.webp,B,Donat King,packaged,low,sandwich,1,0.3384338319301605
+B16,S20,B16_K06_K_Atas_Donat_Warung_NIM.webp,B,Donat Warung,packaged,top,cake,1,0.6868902444839478
+B16,S20,B16_K06_K_Atas_Donat_Warung_NIM.webp,B,Donat Warung,packaged,top,donut,0,
+B17,S21,B17_K06_K_Miring_Donat_Warung.webp,B,Donat Warung,packaged,oblique,cake,1,0.6474580764770508
+B17,S21,B17_K06_K_Miring_Donat_Warung.webp,B,Donat Warung,packaged,oblique,donut,0,
+B17,S21,B17_K06_K_Miring_Donat_Warung.webp,B,Donat Warung,packaged,oblique,dining table,1,0.32909032702445984
+B18,S22,B18_K06_K_Rendah_Donat_Warung.webp,B,Donat Warung,packaged,low,cake,1,0.4721120595932007
+B18,S22,B18_K06_K_Rendah_Donat_Warung.webp,B,Donat Warung,packaged,low,donut,0,
+C01,S23,C01_K01_P_Atas_Bingka_Mini_NIM.jpg,C,Bingka Mini,plate,top,cake,0,
+C01,S23,C01_K01_P_Atas_Bingka_Mini_NIM.jpg,C,Bingka Mini,plate,top,donut,0,
+C02,S24,C02_K01_P_Miring_Bingka_Mini.webp,C,Bingka Mini,plate,oblique,cake,0,
+C02,S24,C02_K01_P_Miring_Bingka_Mini.webp,C,Bingka Mini,plate,oblique,donut,0,
+C02,S24,C02_K01_P_Miring_Bingka_Mini.webp,C,Bingka Mini,plate,oblique,bowl,1,0.4905572831630707
+C03,S25,C03_K01_P_Rendah_Bingka_Mini.webp,C,Bingka Mini,plate,low,cake,0,
+C03,S25,C03_K01_P_Rendah_Bingka_Mini.webp,C,Bingka Mini,plate,low,donut,0,
+C03,S25,C03_K01_P_Rendah_Bingka_Mini.webp,C,Bingka Mini,plate,low,broccoli,1,0.7302762866020203
+C03,S25,C03_K01_P_Rendah_Bingka_Mini.webp,C,Bingka Mini,plate,low,dining table,1,0.25308313965797424
+C04,S26,C04_K02_P_Atas_Wadai_Cincin_NIM.webp,C,Wadai Cincin,plate,top,cake,0,
+C04,S26,C04_K02_P_Atas_Wadai_Cincin_NIM.webp,C,Wadai Cincin,plate,top,donut,1,0.8346976637840271
+C04,S26,C04_K02_P_Atas_Wadai_Cincin_NIM.webp,C,Wadai Cincin,plate,top,toilet,1,0.5402640104293823
+C05,S27,C05_K02_P_Miring_Wadai_Cincin.webp,C,Wadai Cincin,plate,oblique,cake,0,
+C05,S27,C05_K02_P_Miring_Wadai_Cincin.webp,C,Wadai Cincin,plate,oblique,donut,1,0.9537133574485779
+C06,S28,C06_K02_P_Rendah_Wadai_Cincin.webp,C,Wadai Cincin,plate,low,cake,0,
+C06,S28,C06_K02_P_Rendah_Wadai_Cincin.webp,C,Wadai Cincin,plate,low,donut,1,0.9308258295059204
+C07,S29,C07_K03_P_Atas_Amparan_Tatak.webp,C,Amparan Tatak,plate,top,cake,1,0.5308331847190857
+C07,S29,C07_K03_P_Atas_Amparan_Tatak.webp,C,Amparan Tatak,plate,top,donut,0,
+C07,S29,C07_K03_P_Atas_Amparan_Tatak.webp,C,Amparan Tatak,plate,top,dining table,1,0.4347764849662781
+C08,S30,C08_K03_P_Miring_Amparan_Tatak.webp,C,Amparan Tatak,plate,oblique,cake,1,0.48692119121551514
+C08,S30,C08_K03_P_Miring_Amparan_Tatak.webp,C,Amparan Tatak,plate,oblique,donut,0,
+C08,S30,C08_K03_P_Miring_Amparan_Tatak.webp,C,Amparan Tatak,plate,oblique,dining table,1,0.3000500202178955
+C09,S31,C09_K03_P_Rendah_Amparan_Tatak.webp,C,Amparan Tatak,plate,low,cake,1,0.766880989074707
+C09,S31,C09_K03_P_Rendah_Amparan_Tatak.webp,C,Amparan Tatak,plate,low,donut,0,
+C09,S31,C09_K03_P_Rendah_Amparan_Tatak.webp,C,Amparan Tatak,plate,low,dining table,1,0.4936099052429199
+C10,S32,C10_K04_P_Atas_Chocolate_Cake_NIM.jpg,C,Chocolate Cake,plate,top,cake,1,0.41083499789237976
+C10,S32,C10_K04_P_Atas_Chocolate_Cake_NIM.jpg,C,Chocolate Cake,plate,top,donut,0,
+C10,S32,C10_K04_P_Atas_Chocolate_Cake_NIM.jpg,C,Chocolate Cake,plate,top,bowl,1,0.548727810382843
+C11,S33,C11_K04_P_Miring_Chocolate_Cake.jpg,C,Chocolate Cake,plate,oblique,cake,1,0.7769237160682678
+C11,S33,C11_K04_P_Miring_Chocolate_Cake.jpg,C,Chocolate Cake,plate,oblique,donut,0,
+C11,S33,C11_K04_P_Miring_Chocolate_Cake.jpg,C,Chocolate Cake,plate,oblique,dining table,1,0.32899612188339233
+C12,S34,C12_K04_P_Rendah_Chocolate_Cake.webp,C,Chocolate Cake,plate,low,cake,1,0.42911675572395325
+C12,S34,C12_K04_P_Rendah_Chocolate_Cake.webp,C,Chocolate Cake,plate,low,donut,0,
+C13,S35,C13_K05_P_Atas_Donat_King.webp,C,Donat King,plate,top,cake,0,
+C13,S35,C13_K05_P_Atas_Donat_King.webp,C,Donat King,plate,top,donut,0,
+C13,S35,C13_K05_P_Atas_Donat_King.webp,C,Donat King,plate,top,dining table,1,0.3439291715621948
+C14,S36,C14_K05_P_Miring_Donat_King.webp,C,Donat King,plate,oblique,cake,0,
+C14,S36,C14_K05_P_Miring_Donat_King.webp,C,Donat King,plate,oblique,donut,0,
+C14,S36,C14_K05_P_Miring_Donat_King.webp,C,Donat King,plate,oblique,dining table,1,0.5040608048439026
+C14,S36,C14_K05_P_Miring_Donat_King.webp,C,Donat King,plate,oblique,sandwich,1,0.26605790853500366
+C15,S37,C15_K05_P_Rendah_Donat_King.webp,C,Donat King,plate,low,cake,0,
+C15,S37,C15_K05_P_Rendah_Donat_King.webp,C,Donat King,plate,low,donut,0,
+C15,S37,C15_K05_P_Rendah_Donat_King.webp,C,Donat King,plate,low,dining table,1,0.6367325782775879
+C16,S38,C16_K06_P_Atas_Donat_Warung_NIM.jpg,C,Donat Warung,plate,top,cake,1,0.4448671340942383
+C16,S38,C16_K06_P_Atas_Donat_Warung_NIM.jpg,C,Donat Warung,plate,top,donut,0,
+C16,S38,C16_K06_P_Atas_Donat_Warung_NIM.jpg,C,Donat Warung,plate,top,bowl,1,0.4999443292617798
+C17,S39,C17_K06_P_Miring_Donat_Warung.webp,C,Donat Warung,plate,oblique,cake,0,
+C17,S39,C17_K06_P_Miring_Donat_Warung.webp,C,Donat Warung,plate,oblique,donut,0,
+C17,S39,C17_K06_P_Miring_Donat_Warung.webp,C,Donat Warung,plate,oblique,spoon,1,0.3625629246234894
+C17,S39,C17_K06_P_Miring_Donat_Warung.webp,C,Donat Warung,plate,oblique,bowl,1,0.3504144549369812
+C17,S39,C17_K06_P_Miring_Donat_Warung.webp,C,Donat Warung,plate,oblique,dining table,1,0.3161419928073883
+C18,S40,C18_K06_P_Rendah_Donat_Warung.webp,C,Donat Warung,plate,low,cake,0,
+C18,S40,C18_K06_P_Rendah_Donat_Warung.webp,C,Donat Warung,plate,low,donut,0,
+C18,S40,C18_K06_P_Rendah_Donat_Warung.webp,C,Donat Warung,plate,low,dining table,1,0.3791249990463257
+D01,S41,D01_Bingka_Mini.webp,D,,,,cake,0,
+D01,S41,D01_Bingka_Mini.webp,D,,,,donut,0,
+D01,S41,D01_Bingka_Mini.webp,D,,,,dining table,1,0.4456002414226532
+D02,S42,D02_Wadai_Cincin.webp,D,,,,cake,0,
+D02,S42,D02_Wadai_Cincin.webp,D,,,,donut,3,0.9299724499384562
+D02,S42,D02_Wadai_Cincin.webp,D,,,,dining table,1,0.2784770131111145
+D03,S43,D03_Donat_King.webp,D,,,,cake,0,
+D03,S43,D03_Donat_King.webp,D,,,,donut,3,0.8164021968841553
+D03,S43,D03_Donat_King.webp,D,,,,dining table,1,0.308825820684433
+D04,S44,D04_Donat_Warung_Miring.webp,D,,,,cake,0,
+D04,S44,D04_Donat_Warung_Miring.webp,D,,,,donut,0,
+D04,S44,D04_Donat_Warung_Miring.webp,D,,,,sandwich,1,0.5858232975006104
+D04,S44,D04_Donat_Warung_Miring.webp,D,,,,dining table,1,0.49158915877342224
+D05,S45,D05_Kue_Tradisional.webp,D,,,,cake,0,
+D05,S45,D05_Kue_Tradisional.webp,D,,,,donut,1,0.8661990761756897
+D05,S45,D05_Kue_Tradisional.webp,D,,,,dining table,1,0.27258211374282837
+D06,S46,D06_King_dan_Warung_Atas.jpg,D,,,,cake,2,0.4412350505590439
+D06,S46,D06_King_dan_Warung_Atas.jpg,D,,,,donut,0,
+D06,S46,D06_King_dan_Warung_Atas.jpg,D,,,,dining table,1,0.3412604033946991
+D07,S47,D07_Enam_Jenis_Atas.jpg,D,,,,cake,1,0.5308920741081238
+D07,S47,D07_Enam_Jenis_Atas.jpg,D,,,,donut,3,0.5832822819550832
+D07,S47,D07_Enam_Jenis_Atas.jpg,D,,,,dining table,1,0.4040910303592682
+D08,S48,D08_Enam_Jenis_Miring.jpg,D,,,,cake,2,0.529081717133522
+D08,S48,D08_Enam_Jenis_Miring.jpg,D,,,,donut,2,0.7117022573947906
+D08,S48,D08_Enam_Jenis_Miring.jpg,D,,,,dining table,1,0.3118274211883545
+E01,S49,E01_Wadai_Cincin_Terpisah.webp,E,,,,cake,0,
+E01,S49,E01_Wadai_Cincin_Terpisah.webp,E,,,,donut,2,0.9203587770462036
+E01,S49,E01_Wadai_Cincin_Terpisah.webp,E,,,,dining table,1,0.34455400705337524
+E02,S50,E02_Wadai_Cincin_Tertutup_Sebagian.webp,E,,,,cake,0,
+E02,S50,E02_Wadai_Cincin_Tertutup_Sebagian.webp,E,,,,donut,2,0.8465999066829681
+E02,S50,E02_Wadai_Cincin_Tertutup_Sebagian.webp,E,,,,dining table,1,0.6637900471687317
+E03,S51,E03_Wadai_Cincin_Tertutup_Lebih_Banyak.webp,E,,,,cake,0,
+E03,S51,E03_Wadai_Cincin_Tertutup_Lebih_Banyak.webp,E,,,,donut,1,0.8620254993438721
+E03,S51,E03_Wadai_Cincin_Tertutup_Lebih_Banyak.webp,E,,,,dining table,1,0.6379091739654541
+E04,S52,E04_Donat_Warung_Terpisah.webp,E,,,,cake,1,0.2685098350048065
+E04,S52,E04_Donat_Warung_Terpisah.webp,E,,,,donut,0,
+E04,S52,E04_Donat_Warung_Terpisah.webp,E,,,,dining table,1,0.3346315026283264
+E05,S53,E05_Donat_Warung_Tertutup_Sebagian.webp,E,,,,cake,1,0.30641838908195496
+E05,S53,E05_Donat_Warung_Tertutup_Sebagian.webp,E,,,,donut,0,
+E05,S53,E05_Donat_Warung_Tertutup_Sebagian.webp,E,,,,dining table,1,0.6153265833854675
+E06,S54,E06_Donat_Warung_Tertutup_Lebih_Banyak.webp,E,,,,cake,1,0.5604396462440491
+E06,S54,E06_Donat_Warung_Tertutup_Lebih_Banyak.webp,E,,,,donut,0,
+E06,S54,E06_Donat_Warung_Tertutup_Lebih_Banyak.webp,E,,,,dining table,1,0.36553651094436646

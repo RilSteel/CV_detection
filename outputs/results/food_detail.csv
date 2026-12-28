@@ -1,0 +1,73 @@
+source_id,session,food_name,presentation,angle,model,food_count,cake_count,donut_count,target_count,detected_classes
+S5,B,Bingka Mini,packaged,top,YOLO11n,1,0,0,0,"cup, bowl"
+S6,B,Bingka Mini,packaged,oblique,YOLO11n,1,0,0,0,
+S7,B,Bingka Mini,packaged,low,YOLO11n,1,0,0,0,
+S8,B,Wadai Cincin,packaged,top,YOLO11n,1,0,1,1,donut
+S9,B,Wadai Cincin,packaged,oblique,YOLO11n,1,0,1,1,"donut, dining table"
+S10,B,Wadai Cincin,packaged,low,YOLO11n,1,0,1,1,donut
+S11,B,Amparan Tatak,packaged,top,YOLO11n,1,0,0,0,
+S12,B,Amparan Tatak,packaged,oblique,YOLO11n,1,0,0,0,"sandwich, dining table"
+S13,B,Amparan Tatak,packaged,low,YOLO11n,1,0,0,0,"fork, spoon, dining table"
+S14,B,Chocolate Cake,packaged,top,YOLO11n,1,0,0,0,bowl
+S15,B,Chocolate Cake,packaged,oblique,YOLO11n,1,0,0,0,"bowl, dining table, carrot"
+S16,B,Chocolate Cake,packaged,low,YOLO11n,1,0,0,0,"hot dog, person"
+S17,B,Donat King,packaged,top,YOLO11n,1,0,0,0,
+S18,B,Donat King,packaged,oblique,YOLO11n,1,0,0,0,"dining table, broccoli"
+S19,B,Donat King,packaged,low,YOLO11n,1,0,0,0,"knife, sandwich"
+S20,B,Donat Warung,packaged,top,YOLO11n,1,1,0,1,cake
+S21,B,Donat Warung,packaged,oblique,YOLO11n,1,1,0,1,"cake, dining table"
+S22,B,Donat Warung,packaged,low,YOLO11n,1,1,0,1,cake
+S23,C,Bingka Mini,plate,top,YOLO11n,1,0,0,0,
+S24,C,Bingka Mini,plate,oblique,YOLO11n,1,0,0,0,bowl
+S25,C,Bingka Mini,plate,low,YOLO11n,1,0,0,0,"broccoli, dining table"
+S26,C,Wadai Cincin,plate,top,YOLO11n,1,0,1,1,"donut, toilet"
+S27,C,Wadai Cincin,plate,oblique,YOLO11n,1,0,1,1,donut
+S28,C,Wadai Cincin,plate,low,YOLO11n,1,0,1,1,donut
+S29,C,Amparan Tatak,plate,top,YOLO11n,1,1,0,1,"cake, dining table"
+S30,C,Amparan Tatak,plate,oblique,YOLO11n,1,1,0,1,"cake, dining table"
+S31,C,Amparan Tatak,plate,low,YOLO11n,1,1,0,1,"cake, dining table"
+S32,C,Chocolate Cake,plate,top,YOLO11n,1,1,0,1,"bowl, cake"
+S33,C,Chocolate Cake,plate,oblique,YOLO11n,1,1,0,1,"cake, dining table"
+S34,C,Chocolate Cake,plate,low,YOLO11n,1,1,0,1,cake
+S35,C,Donat King,plate,top,YOLO11n,1,0,0,0,dining table
+S36,C,Donat King,plate,oblique,YOLO11n,1,0,0,0,"dining table, sandwich"
+S37,C,Donat King,plate,low,YOLO11n,1,0,0,0,dining table
+S38,C,Donat Warung,plate,top,YOLO11n,1,1,0,1,"bowl, cake"
+S39,C,Donat Warung,plate,oblique,YOLO11n,1,0,0,0,"spoon, bowl, dining table"
+S40,C,Donat Warung,plate,low,YOLO11n,1,0,0,0,dining table
+S5,B,Bingka Mini,packaged,top,YOLO11s,1,0,0,0,bowl
+S6,B,Bingka Mini,packaged,oblique,YOLO11s,1,0,0,0,bowl
+S7,B,Bingka Mini,packaged,low,YOLO11s,1,0,0,0,broccoli
+S8,B,Wadai Cincin,packaged,top,YOLO11s,1,0,1,1,donut
+S9,B,Wadai Cincin,packaged,oblique,YOLO11s,1,0,1,1,donut
+S10,B,Wadai Cincin,packaged,low,YOLO11s,1,0,0,0,
+S11,B,Amparan Tatak,packaged,top,YOLO11s,1,0,0,0,
+S12,B,Amparan Tatak,packaged,oblique,YOLO11s,1,0,0,0,"sandwich, fork"
+S13,B,Amparan Tatak,packaged,low,YOLO11s,1,2,0,2,"fork, cake, cake"
+S14,B,Chocolate Cake,packaged,top,YOLO11s,1,0,0,0,bowl
+S15,B,Chocolate Cake,packaged,oblique,YOLO11s,1,0,0,0,bowl
+S16,B,Chocolate Cake,packaged,low,YOLO11s,1,0,0,0,bowl
+S17,B,Donat King,packaged,top,YOLO11s,1,0,0,0,
+S18,B,Donat King,packaged,oblique,YOLO11s,1,0,0,0,dining table
+S19,B,Donat King,packaged,low,YOLO11s,1,0,0,0,dining table
+S20,B,Donat Warung,packaged,top,YOLO11s,1,1,0,1,cake
+S21,B,Donat Warung,packaged,oblique,YOLO11s,1,1,0,1,cake
+S22,B,Donat Warung,packaged,low,YOLO11s,1,1,0,1,cake
+S23,C,Bingka Mini,plate,top,YOLO11s,1,0,0,0,bowl
+S24,C,Bingka Mini,plate,oblique,YOLO11s,1,0,0,0,bowl
+S25,C,Bingka Mini,plate,low,YOLO11s,1,0,0,0,"bowl, broccoli"
+S26,C,Wadai Cincin,plate,top,YOLO11s,1,0,1,1,donut
+S27,C,Wadai Cincin,plate,oblique,YOLO11s,1,0,1,1,donut
+S28,C,Wadai Cincin,plate,low,YOLO11s,1,0,1,1,"donut, dining table"
+S29,C,Amparan Tatak,plate,top,YOLO11s,1,1,0,1,"dining table, cake"
+S30,C,Amparan Tatak,plate,oblique,YOLO11s,1,0,0,0,"bird, dining table"
+S31,C,Amparan Tatak,plate,low,YOLO11s,1,1,0,1,"sandwich, dining table, cake"
+S32,C,Chocolate Cake,plate,top,YOLO11s,1,0,0,0,bowl
+S33,C,Chocolate Cake,plate,oblique,YOLO11s,1,1,0,1,cake
+S34,C,Chocolate Cake,plate,low,YOLO11s,1,1,0,1,cake
+S35,C,Donat King,plate,top,YOLO11s,1,0,0,0,dining table
+S36,C,Donat King,plate,oblique,YOLO11s,1,0,0,0,broccoli
+S37,C,Donat King,plate,low,YOLO11s,1,0,0,0,"sandwich, dining table"
+S38,C,Donat Warung,plate,top,YOLO11s,1,1,0,1,"bowl, cake, book"
+S39,C,Donat Warung,plate,oblique,YOLO11s,1,0,0,0,"orange, bowl, orange"
+S40,C,Donat Warung,plate,low,YOLO11s,1,0,1,1,donut

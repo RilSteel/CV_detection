@@ -1,0 +1,11 @@
+session,scenario,model,total_images,actual_food_count,target_detections,detected_images
+A,negative,YOLO11n,4,0,0,0
+A,negative,YOLO11s,4,0,0,0
+B,packaged,YOLO11n,18,18,6,6
+B,packaged,YOLO11s,18,18,7,6
+C,unwrapped,YOLO11n,18,18,10,10
+C,unwrapped,YOLO11s,18,18,9,9
+D,multiple,YOLO11n,8,30,17,6
+D,multiple,YOLO11s,8,30,17,6
+E,occlusion,YOLO11n,6,12,8,6
+E,occlusion,YOLO11s,6,12,9,5

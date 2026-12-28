@@ -1,0 +1,25 @@
+food_name,presentation,model,total_images,actual_food_count,cake_count,donut_count,detected_images
+Amparan Tatak,packaged,YOLO11n,3,3,0,0,0
+Amparan Tatak,packaged,YOLO11s,3,3,2,0,1
+Amparan Tatak,plate,YOLO11n,3,3,3,0,3
+Amparan Tatak,plate,YOLO11s,3,3,2,0,2
+Bingka Mini,packaged,YOLO11n,3,3,0,0,0
+Bingka Mini,packaged,YOLO11s,3,3,0,0,0
+Bingka Mini,plate,YOLO11n,3,3,0,0,0
+Bingka Mini,plate,YOLO11s,3,3,0,0,0
+Chocolate Cake,packaged,YOLO11n,3,3,0,0,0
+Chocolate Cake,packaged,YOLO11s,3,3,0,0,0
+Chocolate Cake,plate,YOLO11n,3,3,3,0,3
+Chocolate Cake,plate,YOLO11s,3,3,2,0,2
+Donat King,packaged,YOLO11n,3,3,0,0,0
+Donat King,packaged,YOLO11s,3,3,0,0,0
+Donat King,plate,YOLO11n,3,3,0,0,0
+Donat King,plate,YOLO11s,3,3,0,0,0
+Donat Warung,packaged,YOLO11n,3,3,3,0,3
+Donat Warung,packaged,YOLO11s,3,3,3,0,3
+Donat Warung,plate,YOLO11n,3,3,1,0,1
+Donat Warung,plate,YOLO11s,3,3,1,1,2
+Wadai Cincin,packaged,YOLO11n,3,3,0,3,3
+Wadai Cincin,packaged,YOLO11s,3,3,0,2,2
+Wadai Cincin,plate,YOLO11n,3,3,0,3,3
+Wadai Cincin,plate,YOLO11s,3,3,0,3,3

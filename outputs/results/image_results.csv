@@ -1,0 +1,109 @@
+photo_id,source_id,filename,model,session,scenario,food_name,presentation,angle,food_count,total_objects,inference_ms
+A01,S1,A01_Latar_Kosong.webp,YOLO11n,A,negative,,,,0,0,69.03370004147291
+A02,S2,A02_Piring_Polos.jpg,YOLO11n,A,negative,,,,0,1,50.82340002991259
+A03,S3,A03_Piring_Motif.jpg,YOLO11n,A,negative,,,,0,1,50.2268000273034
+A04,S4,A04_Kemasan_Kosong.webp,YOLO11n,A,negative,,,,0,1,52.87399992812425
+B01,S5,B01_K01_K_Atas_Bingka_Mini_NIM.webp,YOLO11n,B,packaged,Bingka Mini,packaged,top,1,2,61.30750000011176
+B02,S6,B02_K01_K_Miring_Bingka_Mini.webp,YOLO11n,B,packaged,Bingka Mini,packaged,oblique,1,0,74.65389999561012
+B03,S7,B03_K01_K_Rendah_Bingka_Mini.webp,YOLO11n,B,packaged,Bingka Mini,packaged,low,1,0,72.994300047867
+B04,S8,B04_K02_K_Atas_Wadai_Cincin_NIM.webp,YOLO11n,B,packaged,Wadai Cincin,packaged,top,1,1,72.28980003856122
+B05,S9,B05_K02_K_Miring_Wadai_Cincin.webp,YOLO11n,B,packaged,Wadai Cincin,packaged,oblique,1,2,76.22120005544275
+B06,S10,B06_K02_K_Rendah_Wadai_Cincin.webp,YOLO11n,B,packaged,Wadai Cincin,packaged,low,1,1,243.2949000503868
+B07,S11,B07_K03_K_Atas_Amparan_Tatak.webp,YOLO11n,B,packaged,Amparan Tatak,packaged,top,1,0,54.0492000291124
+B08,S12,B08_K03_K_Miring_Amparan_Tatak.webp,YOLO11n,B,packaged,Amparan Tatak,packaged,oblique,1,2,81.95500005967915
+B09,S13,B09_K03_K_Rendah_Amparan_Tatak.webp,YOLO11n,B,packaged,Amparan Tatak,packaged,low,1,3,48.52800001390278
+B10,S14,B10_K04_K_Atas_Chocolate_Cake.webp,YOLO11n,B,packaged,Chocolate Cake,packaged,top,1,1,75.73059992864728
+B11,S15,B11_K04_K_Miring_Chocolate_Cake.webp,YOLO11n,B,packaged,Chocolate Cake,packaged,oblique,1,3,78.63639993593097
+B12,S16,B12_K04_K_Rendah_Chocolate_Cake.webp,YOLO11n,B,packaged,Chocolate Cake,packaged,low,1,2,60.327099985443056
+B13,S17,B13_K05_K_Atas_Donat_King.webp,YOLO11n,B,packaged,Donat King,packaged,top,1,0,91.2352999439463
+B14,S18,B14_K05_K_Miring_Donat_King.webp,YOLO11n,B,packaged,Donat King,packaged,oblique,1,2,83.24539999011904
+B15,S19,B15_K05_K_Rendah_Donat_King.webp,YOLO11n,B,packaged,Donat King,packaged,low,1,2,72.60790001600981
+B16,S20,B16_K06_K_Atas_Donat_Warung_NIM.webp,YOLO11n,B,packaged,Donat Warung,packaged,top,1,1,74.61700006388128
+B17,S21,B17_K06_K_Miring_Donat_Warung.webp,YOLO11n,B,packaged,Donat Warung,packaged,oblique,1,2,72.1738999709487
+B18,S22,B18_K06_K_Rendah_Donat_Warung.webp,YOLO11n,B,packaged,Donat Warung,packaged,low,1,1,73.38610000442713
+C01,S23,C01_K01_P_Atas_Bingka_Mini_NIM.jpg,YOLO11n,C,unwrapped,Bingka Mini,plate,top,1,0,45.690400060266256
+C02,S24,C02_K01_P_Miring_Bingka_Mini.webp,YOLO11n,C,unwrapped,Bingka Mini,plate,oblique,1,1,48.68460004217923
+C03,S25,C03_K01_P_Rendah_Bingka_Mini.webp,YOLO11n,C,unwrapped,Bingka Mini,plate,low,1,2,55.94959994778037
+C04,S26,C04_K02_P_Atas_Wadai_Cincin_NIM.webp,YOLO11n,C,unwrapped,Wadai Cincin,plate,top,1,2,55.30769994948059
+C05,S27,C05_K02_P_Miring_Wadai_Cincin.webp,YOLO11n,C,unwrapped,Wadai Cincin,plate,oblique,1,1,69.53999993856996
+C06,S28,C06_K02_P_Rendah_Wadai_Cincin.webp,YOLO11n,C,unwrapped,Wadai Cincin,plate,low,1,1,57.836499996483326
+C07,S29,C07_K03_P_Atas_Amparan_Tatak.webp,YOLO11n,C,unwrapped,Amparan Tatak,plate,top,1,2,77.94430002104491
+C08,S30,C08_K03_P_Miring_Amparan_Tatak.webp,YOLO11n,C,unwrapped,Amparan Tatak,plate,oblique,1,2,115.22789997979999
+C09,S31,C09_K03_P_Rendah_Amparan_Tatak.webp,YOLO11n,C,unwrapped,Amparan Tatak,plate,low,1,2,64.57089993637055
+C10,S32,C10_K04_P_Atas_Chocolate_Cake_NIM.jpg,YOLO11n,C,unwrapped,Chocolate Cake,plate,top,1,2,47.70450002979487
+C11,S33,C11_K04_P_Miring_Chocolate_Cake.jpg,YOLO11n,C,unwrapped,Chocolate Cake,plate,oblique,1,2,46.119000064209104
+C12,S34,C12_K04_P_Rendah_Chocolate_Cake.webp,YOLO11n,C,unwrapped,Chocolate Cake,plate,low,1,1,51.45349993836135
+C13,S35,C13_K05_P_Atas_Donat_King.webp,YOLO11n,C,unwrapped,Donat King,plate,top,1,1,92.82379993237555
+C14,S36,C14_K05_P_Miring_Donat_King.webp,YOLO11n,C,unwrapped,Donat King,plate,oblique,1,2,57.907699956558645
+C15,S37,C15_K05_P_Rendah_Donat_King.webp,YOLO11n,C,unwrapped,Donat King,plate,low,1,1,67.95920000877231
+C16,S38,C16_K06_P_Atas_Donat_Warung_NIM.jpg,YOLO11n,C,unwrapped,Donat Warung,plate,top,1,2,61.29220000002533
+C17,S39,C17_K06_P_Miring_Donat_Warung.webp,YOLO11n,C,unwrapped,Donat Warung,plate,oblique,1,3,45.21020001266152
+C18,S40,C18_K06_P_Rendah_Donat_Warung.webp,YOLO11n,C,unwrapped,Donat Warung,plate,low,1,1,188.68360004853457
+D01,S41,D01_Bingka_Mini.webp,YOLO11n,D,multiple,,,,3,1,91.06989996507764
+D02,S42,D02_Wadai_Cincin.webp,YOLO11n,D,multiple,,,,3,4,57.95889999717474
+D03,S43,D03_Donat_King.webp,YOLO11n,D,multiple,,,,4,4,59.71559998579323
+D04,S44,D04_Donat_Warung_Miring.webp,YOLO11n,D,multiple,,,,3,2,67.6493999781087
+D05,S45,D05_Kue_Tradisional.webp,YOLO11n,D,multiple,,,,3,2,65.09370007552207
+D06,S46,D06_King_dan_Warung_Atas.jpg,YOLO11n,D,multiple,,,,2,3,64.03580005280674
+D07,S47,D07_Enam_Jenis_Atas.jpg,YOLO11n,D,multiple,,,,6,5,47.29140002746135
+D08,S48,D08_Enam_Jenis_Miring.jpg,YOLO11n,D,multiple,,,,6,5,52.63409996405244
+E01,S49,E01_Wadai_Cincin_Terpisah.webp,YOLO11n,E,occlusion,,,,2,3,46.30020004697144
+E02,S50,E02_Wadai_Cincin_Tertutup_Sebagian.webp,YOLO11n,E,occlusion,,,,2,3,70.5304000293836
+E03,S51,E03_Wadai_Cincin_Tertutup_Lebih_Banyak.webp,YOLO11n,E,occlusion,,,,2,2,77.785300090909
+E04,S52,E04_Donat_Warung_Terpisah.webp,YOLO11n,E,occlusion,,,,2,2,69.00510005652905
+E05,S53,E05_Donat_Warung_Tertutup_Sebagian.webp,YOLO11n,E,occlusion,,,,2,2,56.49640003684908
+E06,S54,E06_Donat_Warung_Tertutup_Lebih_Banyak.webp,YOLO11n,E,occlusion,,,,2,2,94.96989997569472
+A01,S1,A01_Latar_Kosong.webp,YOLO11s,A,negative,,,,0,0,137.18629989307374
+A02,S2,A02_Piring_Polos.jpg,YOLO11s,A,negative,,,,0,1,103.49949996452779
+A03,S3,A03_Piring_Motif.jpg,YOLO11s,A,negative,,,,0,1,98.96850003860891
+A04,S4,A04_Kemasan_Kosong.webp,YOLO11s,A,negative,,,,0,1,105.63060001004487
+B01,S5,B01_K01_K_Atas_Bingka_Mini_NIM.webp,YOLO11s,B,packaged,Bingka Mini,packaged,top,1,1,133.03530006669462
+B02,S6,B02_K01_K_Miring_Bingka_Mini.webp,YOLO11s,B,packaged,Bingka Mini,packaged,oblique,1,1,136.56589994207025
+B03,S7,B03_K01_K_Rendah_Bingka_Mini.webp,YOLO11s,B,packaged,Bingka Mini,packaged,low,1,1,109.44349993951619
+B04,S8,B04_K02_K_Atas_Wadai_Cincin_NIM.webp,YOLO11s,B,packaged,Wadai Cincin,packaged,top,1,1,111.72479996457696
+B05,S9,B05_K02_K_Miring_Wadai_Cincin.webp,YOLO11s,B,packaged,Wadai Cincin,packaged,oblique,1,1,136.60770002752542
+B06,S10,B06_K02_K_Rendah_Wadai_Cincin.webp,YOLO11s,B,packaged,Wadai Cincin,packaged,low,1,0,135.17909997608513
+B07,S11,B07_K03_K_Atas_Amparan_Tatak.webp,YOLO11s,B,packaged,Amparan Tatak,packaged,top,1,0,144.80609993916005
+B08,S12,B08_K03_K_Miring_Amparan_Tatak.webp,YOLO11s,B,packaged,Amparan Tatak,packaged,oblique,1,2,157.18849992845207
+B09,S13,B09_K03_K_Rendah_Amparan_Tatak.webp,YOLO11s,B,packaged,Amparan Tatak,packaged,low,1,3,104.906199965626
+B10,S14,B10_K04_K_Atas_Chocolate_Cake.webp,YOLO11s,B,packaged,Chocolate Cake,packaged,top,1,1,123.95329994615167
+B11,S15,B11_K04_K_Miring_Chocolate_Cake.webp,YOLO11s,B,packaged,Chocolate Cake,packaged,oblique,1,1,126.37360009830445
+B12,S16,B12_K04_K_Rendah_Chocolate_Cake.webp,YOLO11s,B,packaged,Chocolate Cake,packaged,low,1,1,134.0388999087736
+B13,S17,B13_K05_K_Atas_Donat_King.webp,YOLO11s,B,packaged,Donat King,packaged,top,1,0,134.71240003127605
+B14,S18,B14_K05_K_Miring_Donat_King.webp,YOLO11s,B,packaged,Donat King,packaged,oblique,1,1,125.0792999053374
+B15,S19,B15_K05_K_Rendah_Donat_King.webp,YOLO11s,B,packaged,Donat King,packaged,low,1,1,140.21859993226826
+B16,S20,B16_K06_K_Atas_Donat_Warung_NIM.webp,YOLO11s,B,packaged,Donat Warung,packaged,top,1,1,131.79559994023293
+B17,S21,B17_K06_K_Miring_Donat_Warung.webp,YOLO11s,B,packaged,Donat Warung,packaged,oblique,1,1,142.00339990202338
+B18,S22,B18_K06_K_Rendah_Donat_Warung.webp,YOLO11s,B,packaged,Donat Warung,packaged,low,1,1,236.62739992141724
+C01,S23,C01_K01_P_Atas_Bingka_Mini_NIM.jpg,YOLO11s,C,unwrapped,Bingka Mini,plate,top,1,1,138.96770006977022
+C02,S24,C02_K01_P_Miring_Bingka_Mini.webp,YOLO11s,C,unwrapped,Bingka Mini,plate,oblique,1,1,104.88679993432015
+C03,S25,C03_K01_P_Rendah_Bingka_Mini.webp,YOLO11s,C,unwrapped,Bingka Mini,plate,low,1,2,233.3228999050334
+C04,S26,C04_K02_P_Atas_Wadai_Cincin_NIM.webp,YOLO11s,C,unwrapped,Wadai Cincin,plate,top,1,1,122.93150008190423
+C05,S27,C05_K02_P_Miring_Wadai_Cincin.webp,YOLO11s,C,unwrapped,Wadai Cincin,plate,oblique,1,1,138.42790003400296
+C06,S28,C06_K02_P_Rendah_Wadai_Cincin.webp,YOLO11s,C,unwrapped,Wadai Cincin,plate,low,1,2,109.0562999015674
+C07,S29,C07_K03_P_Atas_Amparan_Tatak.webp,YOLO11s,C,unwrapped,Amparan Tatak,plate,top,1,2,171.58339999150485
+C08,S30,C08_K03_P_Miring_Amparan_Tatak.webp,YOLO11s,C,unwrapped,Amparan Tatak,plate,oblique,1,2,114.67479995917529
+C09,S31,C09_K03_P_Rendah_Amparan_Tatak.webp,YOLO11s,C,unwrapped,Amparan Tatak,plate,low,1,3,212.06890000030398
+C10,S32,C10_K04_P_Atas_Chocolate_Cake_NIM.jpg,YOLO11s,C,unwrapped,Chocolate Cake,plate,top,1,1,145.4812999581918
+C11,S33,C11_K04_P_Miring_Chocolate_Cake.jpg,YOLO11s,C,unwrapped,Chocolate Cake,plate,oblique,1,1,99.7874999884516
+C12,S34,C12_K04_P_Rendah_Chocolate_Cake.webp,YOLO11s,C,unwrapped,Chocolate Cake,plate,low,1,1,104.29630009457469
+C13,S35,C13_K05_P_Atas_Donat_King.webp,YOLO11s,C,unwrapped,Donat King,plate,top,1,1,134.25730005837977
+C14,S36,C14_K05_P_Miring_Donat_King.webp,YOLO11s,C,unwrapped,Donat King,plate,oblique,1,1,211.0864999704063
+C15,S37,C15_K05_P_Rendah_Donat_King.webp,YOLO11s,C,unwrapped,Donat King,plate,low,1,2,101.79840005002916
+C16,S38,C16_K06_P_Atas_Donat_Warung_NIM.jpg,YOLO11s,C,unwrapped,Donat Warung,plate,top,1,3,144.23959993291646
+C17,S39,C17_K06_P_Miring_Donat_Warung.webp,YOLO11s,C,unwrapped,Donat Warung,plate,oblique,1,3,100.63929995521903
+C18,S40,C18_K06_P_Rendah_Donat_Warung.webp,YOLO11s,C,unwrapped,Donat Warung,plate,low,1,1,105.39859998971224
+D01,S41,D01_Bingka_Mini.webp,YOLO11s,D,multiple,,,,3,0,215.66440002061427
+D02,S42,D02_Wadai_Cincin.webp,YOLO11s,D,multiple,,,,3,4,117.24729998968542
+D03,S43,D03_Donat_King.webp,YOLO11s,D,multiple,,,,4,1,132.02129991259426
+D04,S44,D04_Donat_Warung_Miring.webp,YOLO11s,D,multiple,,,,3,4,106.19369999039918
+D05,S45,D05_Kue_Tradisional.webp,YOLO11s,D,multiple,,,,3,3,100.08300002664328
+D06,S46,D06_King_dan_Warung_Atas.jpg,YOLO11s,D,multiple,,,,2,1,128.67780006490648
+D07,S47,D07_Enam_Jenis_Atas.jpg,YOLO11s,D,multiple,,,,6,6,98.55120000429451
+D08,S48,D08_Enam_Jenis_Miring.jpg,YOLO11s,D,multiple,,,,6,6,104.42170000169426
+E01,S49,E01_Wadai_Cincin_Terpisah.webp,YOLO11s,E,occlusion,,,,2,3,101.61880007945001
+E02,S50,E02_Wadai_Cincin_Tertutup_Sebagian.webp,YOLO11s,E,occlusion,,,,2,3,101.57599998638034
+E03,S51,E03_Wadai_Cincin_Tertutup_Lebih_Banyak.webp,YOLO11s,E,occlusion,,,,2,2,98.30920002423227
+E04,S52,E04_Donat_Warung_Terpisah.webp,YOLO11s,E,occlusion,,,,2,4,99.53819995280355
+E05,S53,E05_Donat_Warung_Tertutup_Sebagian.webp,YOLO11s,E,occlusion,,,,2,2,103.88509999029338
+E06,S54,E06_Donat_Warung_Tertutup_Lebih_Banyak.webp,YOLO11s,E,occlusion,,,,2,3,96.67150001041591

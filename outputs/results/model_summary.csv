@@ -1,0 +1,3 @@
+model,total_images,total_detections,target_detections,avg_inference_ms,mean_target_confidence
+YOLO11n,54,96,41,71.49357593152672,0.6864543855190277
+YOLO11s,54,92,42,129.7575685031781,0.6788289979809806
